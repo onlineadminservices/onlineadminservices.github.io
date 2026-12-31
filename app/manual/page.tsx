@@ -4,6 +4,11 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'BAZIMART | Manuale',
   description: 'Manuale d\'uso BAZIMART — scegli la lingua.',
+  alternates: {
+    canonical: '/manual',
+    languages: { it: '/manual/it', en: '/manual/en', de: '/manual/de', fr: '/manual/fr', es: '/manual/es', ar: '/manual/ar', 'x-default': '/manual' },
+  },
+  openGraph: { url: 'https://bazimart.com/manual/' },
 }
 
 const LANGUAGES: { code: string; label: string; native: string; available: boolean }[] = [

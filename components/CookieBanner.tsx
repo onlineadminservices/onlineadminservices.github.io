@@ -10,6 +10,7 @@ export default function CookieBanner() {
   }, []);
   const choose = (value: string) => {
     localStorage.setItem('bazimart_cookie_consent', value);
+    window.dispatchEvent(new Event('bazimart-consent'));
     setVisible(false);
   };
   if (!visible) return null;

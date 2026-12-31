@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: 'BAZIMART | Note legali',
   description: 'Note legali del sito informativo BAZIMART.',
   alternates: { canonical: '/legal' },
+  openGraph: { url: 'https://bazimart.com/legal/' },
 };
 
 export default function LegalPage() {

@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: 'BAZIMART | Informativa sulla privacy',
   description: 'Informativa sulla privacy e sui cookie del sito BAZIMART.',
   alternates: { canonical: '/privacy' },
+  openGraph: { url: 'https://bazimart.com/privacy/' },
 };
 
 export default function PrivacyPage() {

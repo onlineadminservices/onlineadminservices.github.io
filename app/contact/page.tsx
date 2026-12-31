@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: 'BAZIMART | Contatto e supporto',
   description: 'Contatta BAZIMART per supporto sul kit di protezione per piano a induzione e sul manuale d’uso.',
   alternates: { canonical: '/contact' },
+  openGraph: { url: 'https://bazimart.com/contact/' },
 };
 
 export default function ContactPage() {

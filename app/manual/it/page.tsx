@@ -4,6 +4,11 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'BAZIMART | Manuale (Italiano)',
   description: "Manuale d'uso completo del Kit Protezione Piano Induzione BAZIMART, in italiano.",
+  alternates: {
+    canonical: '/manual/it',
+    languages: { it: '/manual/it', en: '/manual/en', de: '/manual/de', fr: '/manual/fr', es: '/manual/es', ar: '/manual/ar', 'x-default': '/manual' },
+  },
+  openGraph: { url: 'https://bazimart.com/manual/it/' },
 }
 
 const PAGES = [1, 2, 3, 4]

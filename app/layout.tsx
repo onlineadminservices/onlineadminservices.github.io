@@ -4,6 +4,7 @@ import Link from 'next/link'
 import Footer from '@/components/Footer'
 import CookieBanner from '@/components/CookieBanner'
 import LaunchButton from '@/components/LaunchButton'
+import GoogleAnalytics from '@/components/GoogleAnalytics'
 
 
 export const metadata: Metadata = {
@@ -81,6 +82,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <Footer />
         <CookieBanner />
+        <GoogleAnalytics />
       </body>
     </html>
   )

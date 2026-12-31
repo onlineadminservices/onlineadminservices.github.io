@@ -20,7 +20,15 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { lang: string } }): Metadata {
   const manual = MANUALS[params.lang as LanguageCode]
   if (!manual) return {}
-  return { title: `BAZIMART | ${manual.eyebrow} (${manual.language})`, description: `${manual.title} BAZIMART — ${manual.language}.` }
+  return {
+    title: `BAZIMART | ${manual.eyebrow} (${manual.language})`,
+    description: `${manual.title} BAZIMART — ${manual.language}.`,
+    alternates: {
+      canonical: `/manual/${params.lang}`,
+      languages: { it: '/manual/it', en: '/manual/en', de: '/manual/de', fr: '/manual/fr', es: '/manual/es', ar: '/manual/ar', 'x-default': '/manual' },
+    },
+    openGraph: { url: `https://bazimart.com/manual/${params.lang}/` },
+  }
 }
 
 export default function LocalizedManualPage({ params }: { params: { lang: string } }) {
