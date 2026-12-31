@@ -1,5 +1,5 @@
 1:HL["/_next/static/css/c8d4964191cd1c9d.css","style",{"crossOrigin":""}]
-0:["y0sIgUw_MAAu0pdvO0Oua",[[["",{"children":["privacy",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c8d4964191cd1c9d.css","precedence":"next","crossOrigin":""}]],"$L3"]]]]
+0:["TIbXlrp-6TF86nDbsbYxf",[[["",{"children":["privacy",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c8d4964191cd1c9d.css","precedence":"next","crossOrigin":""}]],"$L3"]]]]
 4:I[8326,["326","static/chunks/326-09f38fdd688d0c7b.js","185","static/chunks/app/layout-6ef45ad8cf15a8b6.js"],""]
 5:I[6488,["931","static/chunks/app/page-86a21229d149ae14.js"],""]
 6:I[6954,[],""]
