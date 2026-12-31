@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://bazimart.com/</loc></url>
-  <url><loc>https://bazimart.com/manual/</loc></url>
-  <url><loc>https://bazimart.com/manual/it/</loc></url>
-  <url><loc>https://bazimart.com/manual/en/</loc></url>
-  <url><loc>https://bazimart.com/manual/de/</loc></url>
-  <url><loc>https://bazimart.com/manual/fr/</loc></url>
-  <url><loc>https://bazimart.com/manual/es/</loc></url>
-  <url><loc>https://bazimart.com/manual/ar/</loc></url>
-  <url><loc>https://bazimart.com/contact/</loc></url>
-  <url><loc>https://bazimart.com/legal/</loc></url>
-  <url><loc>https://bazimart.com/privacy/</loc></url>
+  <url><loc>https://bazimart.com/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://bazimart.com/manual/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://bazimart.com/manual/it/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://bazimart.com/manual/en/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://bazimart.com/manual/de/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://bazimart.com/manual/fr/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://bazimart.com/manual/es/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://bazimart.com/manual/ar/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://bazimart.com/contact/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://bazimart.com/legal/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://bazimart.com/privacy/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
