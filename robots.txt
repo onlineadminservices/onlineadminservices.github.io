@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /listing-preview/
+
+Sitemap: https://bazimart.com/sitemap.xml
