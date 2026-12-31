@@ -5,7 +5,7 @@ import { useEffect } from 'react';
 // Google Analytics 4: si attiva SOLO se NEXT_PUBLIC_GA_MEASUREMENT_ID e'
 // configurato in build E l'utente ha accettato i cookie analitici nel banner.
 // Senza ID reale non viene caricato nessuno script.
-const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || 'G-6907X7QBBX';
 
 export default function GoogleAnalytics() {
   useEffect(() => {
