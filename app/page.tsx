@@ -12,7 +12,7 @@ const jsonLd = {
       name: 'BAZIMART',
       url: 'https://bazimart.com/',
       email: 'info@bazimart.com',
-      sameAs: ['https://www.instagram.com/bazimart.shop/'],
+      sameAs: ['https://www.instagram.com/bazimart.shop/', 'https://www.facebook.com/profile.php?id=61587153493951'],
     },
     {
       '@type': 'Product',

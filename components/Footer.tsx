@@ -19,6 +19,7 @@ export default function Footer() {
             <Link href="/privacy" className="hover:text-[#1A1A1A] transition-colors tracking-wide">Privacy</Link>
             <Link href="/contact" className="hover:text-[#1A1A1A] transition-colors tracking-wide">Contatto</Link>
             <a href="https://www.instagram.com/bazimart.shop/" target="_blank" rel="noopener noreferrer" className="hover:text-[#1A1A1A] transition-colors tracking-wide">Instagram</a>
+            <a href="https://www.facebook.com/profile.php?id=61587153493951" target="_blank" rel="noopener noreferrer" className="hover:text-[#1A1A1A] transition-colors tracking-wide">Facebook</a>
             <LaunchButton className="hover:text-[#1A1A1A] transition-colors tracking-wide">Amazon.it</LaunchButton>
           </nav>
         </div>
