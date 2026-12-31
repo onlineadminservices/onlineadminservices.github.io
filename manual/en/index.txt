@@ -1,5 +1,5 @@
 1:HL["/_next/static/css/c8d4964191cd1c9d.css","style",{"crossOrigin":""}]
-0:["0_AxwGKfUFLpAZ_gD_MpF",[[["",{"children":["manual",{"children":[["lang","en","d"],{"children":["__PAGE__?{\"lang\":\"en\"}",{}]}]}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c8d4964191cd1c9d.css","precedence":"next","crossOrigin":""}]],"$L3"]]]]
+0:["5rzdSyfUkyUi6muLuHiyB",[[["",{"children":["manual",{"children":[["lang","en","d"],{"children":["__PAGE__?{\"lang\":\"en\"}",{}]}]}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c8d4964191cd1c9d.css","precedence":"next","crossOrigin":""}]],"$L3"]]]]
 4:I[8326,["326","static/chunks/326-09f38fdd688d0c7b.js","456","static/chunks/app/manual/%5Blang%5D/page-b99a8933770d2176.js"],""]
 5:I[6488,["931","static/chunks/app/page-86a21229d149ae14.js"],""]
 6:I[6954,[],""]
