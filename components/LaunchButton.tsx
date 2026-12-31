@@ -26,7 +26,7 @@ export default function LaunchButton({
 
   return (
     <>
-      <button type="button" onClick={() => setOpen(true)} className={className} aria-haspopup="dialog">
+      <button type="button" onClick={() => { const w = window as unknown as { gtag?: (...a: unknown[]) => void }; w.gtag?.('event', 'click_amazon', { event_category: 'cta', event_label: 'launch_notice', destination: 'amazon.it/dp/B0H9HVDK5V' }); setOpen(true); }} className={className} aria-haspopup="dialog">
         {children}
       </button>
       {open && (
