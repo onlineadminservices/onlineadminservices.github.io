@@ -210,8 +210,8 @@ export default function HomePage() {
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-8 md:gap-10">
             {features.map((feat) => (
               <article key={feat.tag} className="group">
-                <div className="rounded-2xl overflow-hidden mb-5 md:mb-6 bg-[#252525]" style={{ aspectRatio: '4/3' }}>
-                  <img src={feat.img} alt={feat.alt} width={1254} height={1254} loading="lazy" className="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700" />
+                <div className="rounded-2xl overflow-hidden mb-5 md:mb-6 bg-[#252525]" style={{ aspectRatio: '1/1' }}>
+                  <img src={feat.img} alt={feat.alt} width={1254} height={1254} loading="lazy" className="w-full h-full object-cover object-center opacity-90 group-hover:opacity-100 group-hover:scale-[1.03] transition-all duration-700" />
                 </div>
                 <p className="text-[#C8A878] text-xs tracking-[0.3em] uppercase mb-2">{feat.tag}</p>
                 <h3 className="text-white font-light text-xl mb-2">{feat.title}</h3>
