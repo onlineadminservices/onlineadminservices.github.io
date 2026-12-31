@@ -1,6 +1,6 @@
 1:HL["/_next/static/css/c8d4964191cd1c9d.css","style",{"crossOrigin":""}]
-0:["60JcJifVqVMw1XIuay4cs",[[["",{"children":["manual",{"children":[["lang","es","d"],{"children":["__PAGE__?{\"lang\":\"es\"}",{}]}]}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c8d4964191cd1c9d.css","precedence":"next","crossOrigin":""}]],"$L3"]]]]
-4:I[8326,["326","static/chunks/326-09f38fdd688d0c7b.js","456","static/chunks/app/manual/%5Blang%5D/page-898ef303f051a8dc.js"],""]
+0:["ha28oQdnNqd3vyelRLBMc",[[["",{"children":["manual",{"children":[["lang","es","d"],{"children":["__PAGE__?{\"lang\":\"es\"}",{}]}]}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c8d4964191cd1c9d.css","precedence":"next","crossOrigin":""}]],"$L3"]]]]
+4:I[8326,["326","static/chunks/326-09f38fdd688d0c7b.js","456","static/chunks/app/manual/%5Blang%5D/page-b99a8933770d2176.js"],""]
 5:I[6488,["931","static/chunks/app/page-86a21229d149ae14.js"],""]
 6:I[6954,[],""]
 7:I[7264,[],""]
