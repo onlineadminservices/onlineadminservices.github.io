@@ -36,6 +36,15 @@ const jsonLd = {
         'https://bazimart.com/images/listing-slot-08.jpg',
       ],
       url: AMAZON_URL,
+      offers: {
+        '@type': 'Offer',
+        url: AMAZON_URL,
+        priceCurrency: 'EUR',
+        price: '21.90',
+        availability: 'https://schema.org/PreOrder',
+        availabilityStarts: '2027-01-15',
+        seller: { '@type': 'Organization', name: 'BAZIMART' },
+      },
     },
     {
       '@type': 'FAQPage',
